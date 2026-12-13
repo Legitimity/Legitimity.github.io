@@ -1,189 +1,78 @@
 cv:
-  name: Albert Einstein
-  label: Scientist
-  email: einstein@example.com
-  location: Princeton, NJ
-  image: ""
-  summary: A German-born theoretical physicist, widely ranked among the greatest and most influential scientists of all time
-
+  name: Ruize Chen
+  headline: Undergraduate Student, School of EECS, Peking University
+  location: Beijing, China
+  email: legitimity233@gmail.com
+  website: https://legitimity.github.io
   social_networks:
-    - network: X
-      username: AlbertEinstein
     - network: GitHub
-      username: example
-    - network: LinkedIn
-      username: example
-
-  address:
-    street: 2712 Broadway St
-    city: San Francisco
-    region: California
-    postalCode: CA 94115
-    countryCode: US
+      username: Legitimity
 
   sections:
+    Research Interests:
+      - label: Efficient AI Systems
+        details: Training acceleration and architecture optimization.
+      - label: Machine Learning & LLMs
+        details: Pre-training and post-training methodologies.
+      - label: Algorithms
+        details: Approximate algorithms and advanced data structures.
+
     Education:
-      - institution: University of Zurich
-        location: Zurich, Switzerland
-        url: https://www.uzh.ch/
-        area: Physics
-        studyType: PhD
-        start_date: 1900
-        end_date: 1905
-        score: ""
-        courses: "Theory of Relativity"
+      - institution: Peking University
+        area: Information and Computing Science
+        degree: B.S.
+        location: Beijing, China
+        date: Expected Jun 2029
         highlights:
-          - Description 1.
-          - Description 2.
-
-      - institution: Eidgenössische Technische Hochschule
-        location: Zurich, Switzerland
-        area: Physics
-        studyType: Federal teaching diploma
-        start_date: 1896
-        end_date: 1900
-        highlights:
-          - Description 1.
-          - Description 2.
-
-    Experience:
-      - company: Institute for Advanced Study, Princeton University
-        position: Professor of Theoretical Physics
-        location: Princeton University, NJ
-        start_date: 1933
-        end_date: 1955
-        summary: Teaching at Palmer Physical Laboratory (now 302 Frist Campus Center). While not a professor at Princeton, I associated with the physics professors and continued to give lectures on campus.
-        highlights:
-          - Relativity
-          - Description 2.
-
-      - company: California Institute of Technology
-        position: Visiting Professor
-        location: Pasadena, California, US
-        start_date: 1933
-        end_date: 1933
-        highlights:
-          - Description 1.
-          - Description 2.
-
-      - company: Kaiser Wilhelm Institute for Physics
-        position: Director
-        location: Berlin, Germany
-        start_date: 1917
-        end_date: 1933
-
-      - company: Karl-Ferdinand University
-        position: Professor of Theoretical Physics
-        location: Prague, Czechoslovakia
-        start_date: 1911
-        end_date: 1917
-
-      - company: University of Zurich
-        position: Associate Professor of Theoretical Physics
-        location: Zurich, Switzerland
-        start_date: 1909
-        end_date: 1911
-
-    Volunteer:
-      - company: People's Climate March
-        position: Lead Organizer
-        location: Zurich, Switzerland
-        start_date: 2014-04-01
-        end_date: 2015-07-01
-        summary: Lead organizer for the New York City branch of the People's Climate March, the largest climate march in history.
-        highlights:
-          - "Awarded 'Climate Hero' award by Greenpeace for my efforts organizing the march."
-          - "Men of the year 2014 by Time magazine"
-
-    Awards:
-      - title: Nobel Prize in Physics
-        authors:
-          - "Royal Swedish Academy of Sciences"
-        date: 1921-11-01
-        awarder: Royal Swedish Academy of Sciences
-        url: https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/
-        summary: The Nobel Prizes are five separate prizes that, according to Alfred Nobel's will of 1895, are awarded to 'those who, during the preceding year, have conferred the greatest benefit to humankind.'
-
-      - title: Max Planck Medal
-        authors:
-          - "German Physical Society"
-        date: 2029
-        awarder: German Physical Society
-        summary: Awarded for outstanding scientific achievement
-
-    Publications:
-      - title: Zur Elektrodynamik bewegter Körper
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-06-30
-        url: https://en.wikisource.org/wiki/Translation:On_the_Electrodynamics_of_Moving_Bodies
-        summary: It concerned an interpretation of the Michelson–Morley experiment and the properties of light and time. Special relativity incorporates the principle that the speed of light is the same for all inertial observers regardless of the state of motion of the source.
-
-      - title: Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-03-18
-        url: https://de.wikisource.org/wiki/Über_einen_die_Erzeugung_und_Verwandlung_des_Lichtes_betreffenden_heuristischen_Gesichtspunkt
-        summary: In the second paper, he applied the quantum theory to light to explain the photoelectric effect. In particular, he used the idea of light quanta (photons) to explain experimental results, but stressed the importance of the experimental results. The importance of his work on the photoelectric effect earned him the Nobel Prize in Physics in 1921.
-
-      - title: Die Grundlage der allgemeinen Relativitätstheorie
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1916-03-20
-        url: https://de.wikisource.org/wiki/Die_Grundlage_der_allgemeinen_Relativitätstheorie
-        summary: The publication of the theory of general relativity made him internationally famous. He was professor of physics at the universities of Zurich (1909–1911) and Prague (1911–1912), before he returned to ETH Zurich (1912–1914).
-
-    Skills:
-      - name: Physics
-        level: Master
-        icon: fa-solid fa-hashtag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
-
-    Languages:
-      - name: German
-        summary: "Native speaker"
-
-      - name: English
-        summary: "Fluent"
-
-    Interests:
-      - name: Physics
-        icon: fa-solid fa-tag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
-
-    Certificates:
-      - name: Machine Learning
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-location-dot
-
-      - name: Quantum Computing
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-tag
-
-      - name: Quantum Information
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-envelope
+          - "Academic performance (through Spring 2026): weighted average 91.38/100 across 51 graded credits; overall GPA 3.84/4.00 (P/NP excluded, credit-weighted)."
+          - "Coursework: Fundamentals of Artificial Intelligence; Intermediate Algorithms and Applications; Mathematical Analysis I/II; Advanced Algebra I/II."
+          - "Honor Track grades: Practice of Programming in C&C++ (98); Introduction to Computing A (91)."
 
     Projects:
-      - name: Quantum Computing
-        summary: Quantum computing is the use of quantum-mechanical phenomena such as superposition and entanglement to perform computation. Computers that perform quantum computations are known as quantum computers.
+      - name: Humanoid Badminton Robot (Reinforcement Learning Course Project)
+        date: Nov 2026 - Present
+        location: Peking University
         highlights:
-          - Quantum Teleportation
-          - Quantum Cryptography
-        start_date: 2018-01-01
-        end_date: 2018-01-01
+          - "Trained a 23-DoF Booster T1 humanoid to play one-on-one badminton in Isaac Lab with PPO, building a serve expert from scratch and a receive expert through six generations of curriculum."
+          - "Traced 51 of 67 lost points to the policy's own out-of-bounds returns with evaluation probes, and fixed it with a strict in-bounds reward plus let-go training (93.1% to 98.5% against the course baseline)."
+          - "Designed an offline closed-loop self-play adaptation reaching a 65.8% win rate over 4,098 rallies against the previous best model, and identified an inverted-U curve in which over-training causes forehand forgetting."
+          - "Packaged the final policy as a single deterministic TorchScript model with a side-agnostic player config (97.7% win rate against the course baseline)."
 
-    References:
-      - name: Professor John Doe
-        icon: fa-solid fa-laptop
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
+      - name: Tencent Spark Challenge - nanoGPT Speedrun
+        date: Aug 2026
+        highlights:
+          - "Evolved a nanoGPT GPT-2 baseline into a ~170M-parameter Dense Speedrun model under a 4-hour wall-clock budget."
+          - "Engineered a fused QKVG GEMM with a 1-bank Value Embedding and ReLU² FFN, improving A100 throughput without extra compute."
+          - "Designed a WSD scheduling strategy and reached a final validation loss of 3.005883."
 
-      - name: Professor Jane Smith
-        icon: fa-solid fa-thumbtack
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
+      - name: Guobiao Mahjong AI (Fundamentals of AI Course Project)
+        date: Spring 2026
+        highlights:
+          - "Built a ResNet-based supervised model trained on 98,209 expert self-play matches."
+          - "Removed CPU/IO bottlenecks with lazy loading, an in-worker LRU cache, and a locality-aware sampler."
+          - "Implemented online 12x symmetry augmentation; reached 88.18% masked accuracy and a stable Top-5 Botzone ranking."
+
+    Honors & Awards:
+      - name: Team Representative, ICPC Asia Nanjing Regional Contest
+        date: 2025
+      - name: Gold Medal, National Olympiad in Informatics Winter Camp (NOI WC)
+      - name: Gold Medal, National Olympiad in Informatics Summer Camp (NOI D)
+      - name: Silver Medal, National Olympiad in Informatics (NOI)
+      - name: Silver Medal, Asia-Pacific Informatics Olympiad (APIO)
+        date: 2023
+
+    Programming Profiles:
+      - label: Codeforces
+        details: Legitimity, Nakuru
+      - label: AtCoder
+        details: Legitimity
+
+    Technical Skills:
+      - label: Programming Languages
+        details: C/C++, Python
+      - label: Deep Learning Frameworks
+        details: PyTorch
+      - label: Tools & Environments
+        details: Linux/Ubuntu, Git, GitHub Actions, Isaac Lab (Isaac Sim)
+      - label: Languages
+        details: Mandarin (Native), English (Proficient)

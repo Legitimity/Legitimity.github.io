@@ -4,13 +4,13 @@ permalink: /cv/
 title: CV
 nav: true
 nav_order: 5
-cv_pdf: /assets/pdf/cv_formal.pdf
+cv_pdf: /assets/rendercv/rendercv_output/Ruize_Chen_CV.pdf
 description: A detailed overview of my academic background, research projects, and programming achievements.
 toc:
   sidebar: left
 ---
 
-[下载 PDF 版 CV](/assets/pdf/cv_formal.pdf){: .btn .btn-sm .btn-outline-primary }
+[下载 PDF 版 CV](/assets/rendercv/rendercv_output/Ruize_Chen_CV.pdf){: .btn .btn-sm .btn-outline-primary }
 
 ## Contact
 
@@ -47,6 +47,13 @@ GitHub: [github.com/Legitimity](https://github.com/Legitimity)
 
 ## Research & Project Experience
 
+**Humanoid Badminton Robot - Reinforcement Learning Course Project**
+*Project Lead* | Nov 2026 - Present
+- Trained a 23-DoF Booster T1 humanoid to play one-on-one badminton in Isaac Lab with PPO, building a serve expert from scratch and evolving a receive expert through six generations of curriculum.
+- Diagnosed a win-rate regression with evaluation probes, tracing 51 of 67 lost points to the policy's own returns flying out of bounds, and fixed it with a strict in-bounds reward plus out-of-bounds let-go training (93.1% to 98.5% against the course baseline).
+- Designed an offline closed-loop self-play adaptation that raised the win rate against the previous best model to 65.8% over 4,098 rallies, and identified an inverted-U training curve in which over-training causes forehand forgetting.
+- Packaged the final policy as a single deterministic TorchScript model with a side-agnostic player config, reaching a 97.7% win rate against the course baseline.
+
 **Tencent Spark Challenge - nanoGPT Speedrun**
 *Project Lead / Core Developer* | Aug 2026
 - Conducted structural iterations on the GPT-2 architecture, successfully evolving a baseline model into a ~170M-parameter Dense Speedrun model.
@@ -78,5 +85,5 @@ GitHub: [github.com/Legitimity](https://github.com/Legitimity)
 
 - **Programming Languages:** C/C++, Python.
 - **Deep Learning Frameworks:** PyTorch.
-- **Tools & Environments:** Linux/Ubuntu, Git, GitHub Actions.
+- **Tools & Environments:** Linux/Ubuntu, Git, GitHub Actions, Isaac Lab (Isaac Sim).
 - **Languages:** Mandarin (Native), English (Proficient).
