@@ -19,6 +19,15 @@ Here is a curated list of my open-source projects, research implementations, and
 
 <br>
 
+#### 🦾 Embodied AI & Robotics
+
+<!-- 人形机器人羽毛球：Isaac Lab 强化学习 -->
+<div class="repositories d-flex flex-wrap flex-md-row flex-column justify-content-between align-items-center">
+  {% include repository/repo.liquid repository="Legitimity/BadmintonLab-Game" %}
+</div>
+
+<br>
+
 #### 💻 Honor Track Courses & Algorithm Competitions
 
 <!-- 如果你在 GitHub 上有存放 ICPC/NOI 竞赛代码，或者北大硬核实验班（比如WSPD实现、Agda形式化验证）的代码库，可以把下面几个替换成你真实的仓库名 -->
